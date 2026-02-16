@@ -68,7 +68,7 @@ module.exports = function override(config, env) {
       /**
        * Prevent React version mismatch between this checkout
        * and the one in vendor
-       * See: https://github.com/hyva-themes/magento2-checkout-example/issues/19
+       * See: https://github.com/friends-of-hyva/magento2-react-checkout-example/issues/19
        */
       react: path.resolve('./node_modules/preact/compat'),
       'react-dom': path.resolve('./node_modules/preact/compat'),

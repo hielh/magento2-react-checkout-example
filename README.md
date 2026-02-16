@@ -14,13 +14,13 @@ This module template helps you in this situation. It allows you to use the Hyvä
 We highly recommend going for this approach when it comes to customize Hyvä Checkout.
 
 ## Installation
-- Install Hyvä Checkout via composer. You can find more details in the [**official documentation**](https://hyva-themes.github.io/magento2-react-checkout/installation/)
+- Install Hyvä Checkout via composer. You can find more details in the [**official documentation**](https://friends-of-hyva.github.io/magento2-react-checkout/installation/)
 - Setup this Magento 2 module template in your project. We are naming the module `Hyva_CheckoutExample`.
     - Clone it into `app/code/Hyva/CheckoutExample`
     - Enable your module with `bin/magento module:enable Hyva_CheckoutExample`
     - Run setup upgrade with `bin/magento setup:upgrade`
 
-- Setup ReactApp (See: [How to customize Hyvä Checkout](https://hyva-themes.github.io/magento2-react-checkout/customize/))
+- Setup ReactApp (See: [How to customize Hyvä Checkout](https://friends-of-hyva.github.io/magento2-react-checkout/customize/))
     - Specify payment methods repositories (if any) in `app/code/Hyva/CheckoutExample/reactapp/package.json`.
     - Navigate into `app/code/Hyva/CheckoutExample/reactapp`.
     - Run `npm install` (do not use `yarn`)
